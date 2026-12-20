@@ -48,7 +48,7 @@ Caminhos relativos à base. A [tabela do servidor](https://elitepolartelinha.com
 | conta | POST | /account/2fa/setup, /account/2fa/enable, /account/2fa/disable, /account/2fa/recovery |
 
 - Criar: POST /vitrines com `{"slug":"minha-loja","name":"Minha loja"}`. Use 3 a 40 letras minúsculas, números ou hífens, com letra ou número nas extremidades.
-- Relatório: GET /performance?days=7&storefront=loja-original. Confira os filtros no servidor antes de agregar lojas.
+- Relatório: GET /performance?days=7&vitrine=loja-original. Use `days` igual a 1, 2, 7 ou 30, ou `period=yesterday`, ou `start=AAAA-MM-DD&end=AAAA-MM-DD`. O filtro `vitrine=*` agrega as vitrines do titular.
 - Arquivos: [exemplos de upload](https://elitepolartelinha.com/desenvolvedores#arquivos). Inicie com nome, tamanho em bytes e MIME em `name`, `size`, `type`. Envie partes binárias com `id` e `offset`, finalize com `{"id":"ID"}` e consulte /delivery até o estado ready. Não associe arquivos com falha.
 
 ## Planos e VIP
